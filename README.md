@@ -20,10 +20,10 @@ Aplikasi e-commerce mobile yang dikembangkan menggunakan Flutter dan Dart.
 ## Tambahkan Screenshot
 
 screenshots/
-├── login.png
-├── home.png
-├── product.png
-└── checkout.png
+- login.png
+- home.png
+- product.png
+- checkout.png
 
 ## Cara Menjalankan
 
