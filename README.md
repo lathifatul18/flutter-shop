@@ -17,16 +17,17 @@ Aplikasi e-commerce mobile yang dikembangkan menggunakan Flutter dan Dart.
 - Flutter
 - Dart
 
-## Cara Menjalankan
-
-```bash
-flutter pub get
-flutter run
-
-## 6. Tambahkan Screenshot
+## Tambahkan Screenshot
 
 screenshots/
 ├── login.png
 ├── home.png
 ├── product.png
 └── checkout.png
+
+## Cara Menjalankan
+
+```bash
+flutter pub get
+flutter run
+
